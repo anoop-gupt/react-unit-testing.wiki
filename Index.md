@@ -2,11 +2,11 @@
 
 * Unit Testing
 * Snap Shot Testing
-* What is Jest
-* Basic Concepts
-* Mocking/ Stubbing
-* Expect/ Assert
-* Matchers
+* * * What is Jest
+* * * Basic Concepts
+* * * Mocking/ Stubbing
+* * * Expect/ Assert
+* * * Matchers
 * What is Enzyme
 * Shallow
 * Mount
