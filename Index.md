@@ -1,4 +1,4 @@
-Jest Test React - Testing React Apps with Jest and Enzyme
+Jest Test React - Testing React Apps with Jest and Enzyme (Code Snippets)
 
 * Unit Testing
 * Snap Shot Testing
